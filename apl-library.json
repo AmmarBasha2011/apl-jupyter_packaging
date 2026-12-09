@@ -1,20 +1,20 @@
 {
-  "name": "jupyter_packaging",
-  "package": "jupyter_packaging",
-  "version": "1.0.0",
-  "title": "مكتبة jupyter_packaging — مكتبة jupyter_packaging للغة APL للغة APL",
-  "description": "مكتبة jupyter_packaging للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_packaging.",
-  "entry": "jupyter_packaging_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jupyter_packaging"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jupyter_packaging"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_packaging"
+ "name": "jupyter_packaging",
+ "package": "jupyter_packaging",
+ "version": "1.0.0",
+ "title": "مكتبة jupyter_packaging للغة APL",
+ "description": "مكتبة jupyter_packaging للغة APL. كلمات عربية للغة APL تلف حزمة jupyter_packaging.",
+ "entry": "jupyter_packaging_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jupyter_packaging"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jupyter_packaging"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jupyter_packaging"
 }
